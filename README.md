@@ -2,7 +2,7 @@
 
 Hi, I'm Swagat, a backend-focused software engineer finishing my M.Sc. in Informatik (Computer Science). I care more about whether a claim about my code is actually true than whether it sounds impressive, which is why most of what's below comes with the test that proved it, not just a tech list.
 
-Outside of code: I used to play competitive tennis in the BTV league, and used to work as a tennis instructor.
+Outside of code: I used to play competitive tennis in the BTV league.
 
 [Portfolio](https://swagatskalita092.github.io/) · [LinkedIn](https://linkedin.com/in/swagat-s-kalita) · [Email](mailto:swagatsubhashkalita@gmail.com)
 
