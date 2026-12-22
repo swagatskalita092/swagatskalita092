@@ -11,7 +11,7 @@ Hi, I'm Swagat, a backend-focused AI software engineer. I care more about whethe
 | Project | What it does | Proof |
 |---|---|---|
 | **[ClearScan](https://clearscan.fyi)** · [write-up](https://github.com/swagatskalita092/clearscan-engineering) | Scores a resume against a job ad and shows why. Updates have stopped, but ClearScan will remain online. | 120+ users · 1000+ scans · 551 tests |
-| **[AI On-Call Agent](https://github.com/swagatskalita092/Stack_Overflow_Pipeline/tree/main/oncall_agent)** | Finds why a data pipeline failed, quotes the proof, and waits for a person to approve the fix. | 115 tests · guard model F1 0.90 vs 0.40 for keyword rules |
+| **[AI On-Call Agent](https://github.com/swagatskalita092/Stack_Overflow_Pipeline/tree/main/oncall_agent)** | Finds why a data pipeline failed, quotes the proof, and waits for a person to approve the fix. | Live test: right cause in 22 of 22 incidents, 6 of 6 forbidden requests declined |
 | **[GroundedAsk](https://github.com/swagatskalita092/grounded-ask)** | Answers questions only from your documents. No quote, no answer. | Finds 84% of the relevant documents in the top 10, keyword search 65% |
 | **[Fullproof Toolkit](https://github.com/swagatskalita092/fullproof-project-toolkit)** | A Claude agent that builds a project, attacks it and documents it. | 15 skills · 2 projects built by the agent |
 
